@@ -1,0 +1,27 @@
+# === Target Build Directory ===
+target/
+*.jar
+*.war
+*.ear
+
+# === Eclipse IDE Specific Files ===
+.metadata/
+.classpath
+.project
+.settings/
+*.launch
+*.factorypath
+
+# === IntelliJ IDEA Specific Files ===
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# === VS Code Specific Files ===
+.vscode/
+
+# === OS & System Files ===
+.DS_Store
+Thumbs.db
