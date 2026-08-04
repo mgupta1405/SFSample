@@ -11,8 +11,6 @@ import org.testng.annotations.BeforeMethod;
 
 import com.automation.java.selenium.core.LicenseManager;
 
-import com.automation.java.selenium.ScreenshotUtil;
-
 import java.time.Duration;
 
 public class BaseTest {
@@ -37,10 +35,10 @@ public class BaseTest {
     @AfterMethod(alwaysRun = true)
     public void tearDown(ITestResult result) {
         // Capture full-page screenshot on any test failure
-        if (result.getStatus() == ITestResult.FAILURE) {
+        /*if (result.getStatus() == ITestResult.FAILURE) {
             logger.warn("Test '{}' FAILED — capturing full-page screenshot", result.getName());
             ScreenshotUtil.captureFullPage(driver, result.getName());
-        }
+        }*/
 
         if (driver != null) {
             logger.info("Quitting WebDriver");
